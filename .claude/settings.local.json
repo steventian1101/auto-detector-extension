@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm --prefix frontend install)",
+      "Bash(npm --prefix backend install)",
+      "Bash(npm --prefix frontend run build)",
+      "Bash(ls \"C:\\\\Users\\\\Administrator\\\\job-autofill-extension\")",
+      "Read(//c/Users/Administrator/job-autofill-extension/**)",
+      "Bash(npm --prefix frontend install pdfjs-dist)",
+      "Bash(npm --prefix backend install pdfkit)",
+      "Bash(del frontend\\\\src\\\\ResumeGeneratorPanel.jsx backend\\\\src\\\\pdfBuilder.js)",
+      "Bash(awk 'NR<302 || NR>524' backend/src/server.js)",
+      "Bash(npm --prefix backend uninstall pdfkit)",
+      "Bash(python -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(f'{len\\(d[\\\\\"applications\\\\\"]\\)} applications'\\)\")",
+      "Bash(node -e \"const d=require\\('./backend/data/applications.json'\\); console.log\\(d.applications.length+' applications'\\)\")",
+      "Bash(npm --prefix frontend uninstall dompurify chatgpt-fullstack-starter)",
+      "Bash(npm run *)",
+      "Bash(npm install *)"
+    ]
+  }
+}

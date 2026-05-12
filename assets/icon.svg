@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <!-- coin: rim + face -->
+  <circle cx="64" cy="64" r="62" fill="#9a6e00"/>
+  <circle cx="64" cy="64" r="58" fill="#f7c948"/>
+  <circle cx="64" cy="64" r="50" fill="none" stroke="#9a6e00" stroke-width="1" opacity="0.35"/>
+
+  <!-- legs (drawn first, behind body) -->
+  <g stroke="#1a1a1a" stroke-width="3" fill="none" stroke-linecap="round">
+    <path d="M 55 66 L 40 62"/>
+    <path d="M 54 74 L 36 76"/>
+    <path d="M 55 82 L 42 92"/>
+    <path d="M 73 66 L 88 62"/>
+    <path d="M 74 74 L 92 76"/>
+    <path d="M 73 82 L 86 92"/>
+  </g>
+
+  <!-- pincer arms -->
+  <g stroke="#1a1a1a" stroke-width="5" fill="none" stroke-linecap="round">
+    <path d="M 56 52 L 38 38"/>
+    <path d="M 72 52 L 90 38"/>
+  </g>
+
+  <!-- claws (open C-shape like crab pincers) -->
+  <g fill="#1a1a1a" stroke="#1a1a1a" stroke-width="1.2" stroke-linejoin="round">
+    <path d="M 38 38 Q 28 32 26 22 Q 33 16 40 24 Q 44 30 45 33 Q 41 37 38 38 Z"/>
+    <path d="M 26 22 Q 31 26 35 28" stroke="#f7c948" stroke-width="1.2" fill="none"/>
+
+    <path d="M 90 38 Q 100 32 102 22 Q 95 16 88 24 Q 84 30 83 33 Q 87 37 90 38 Z"/>
+    <path d="M 102 22 Q 97 26 93 28" stroke="#f7c948" stroke-width="1.2" fill="none"/>
+  </g>
+
+  <!-- abdomen / body -->
+  <ellipse cx="64" cy="76" rx="13" ry="16" fill="#262626" stroke="#0d0d0d" stroke-width="1"/>
+  <!-- subtle segment lines -->
+  <g stroke="#0d0d0d" stroke-width="0.8" fill="none" opacity="0.45">
+    <path d="M 52 70 Q 64 72 76 70"/>
+    <path d="M 52 76 Q 64 78 76 76"/>
+    <path d="M 52 82 Q 64 84 76 82"/>
+  </g>
+
+  <!-- head -->
+  <ellipse cx="64" cy="58" rx="11" ry="10" fill="#333333" stroke="#0d0d0d" stroke-width="1"/>
+
+  <!-- eyes -->
+  <circle cx="59" cy="56" r="3.4" fill="#ffffff"/>
+  <circle cx="69" cy="56" r="3.4" fill="#ffffff"/>
+  <circle cx="59.6" cy="56.4" r="1.9" fill="#0d0d0d"/>
+  <circle cx="69.6" cy="56.4" r="1.9" fill="#0d0d0d"/>
+  <!-- sparkles -->
+  <circle cx="60.4" cy="55.5" r="0.8" fill="#ffffff"/>
+  <circle cx="70.4" cy="55.5" r="0.8" fill="#ffffff"/>
+
+  <!-- tail (curving up and over the back) -->
+  <path d="M 64 90 Q 76 102 88 96 Q 96 90 94 80 Q 90 72 84 74"
+        stroke="#1a1a1a" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- stinger -->
+  <path d="M 84 74 L 91 64 L 87 76 Z" fill="#1a1a1a"/>
+</svg>
